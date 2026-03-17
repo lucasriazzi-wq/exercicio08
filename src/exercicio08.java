@@ -1,3 +1,5 @@
+// Nome: Lucas Riazzi Silva Oliveira
+// Matrícula: 1261944618
 
 import java.util.Scanner;
 
@@ -20,8 +22,7 @@ public class exercicio08 {
         kelvin = celsius + 273.15;
 
         System.out.println("\nO valor dessa temperatura em Farenheit é " + farenheit + " °F");
-        System.out.println("\nO valor dessa temperatura em Kelvin é " + kelvin + " K");
-        System.out.println();
+        System.out.println("\nO valor dessa temperatura em Kelvin é " + kelvin + " K\n");
 
         input.close();
     }
